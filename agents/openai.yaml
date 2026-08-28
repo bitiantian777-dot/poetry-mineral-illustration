@@ -1,0 +1,7 @@
+interface:
+  display_name: "诗性矿物色插画"
+  short_description: "将姓名、古诗与意象转译为原创东方矿物色诗意插画作品"
+  default_prompt: "Use $poetry-mineral-illustration to turn this Chinese name or poem into an original poetic mineral-color illustration."
+
+policy:
+  allow_implicit_invocation: true
